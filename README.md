@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: December 02, 2025
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 Three MATLAB scripts written to understand the fundamentals of image warping. Each script implements a different technique, making it possible to compare their behavior and see why some approaches work better than others.
