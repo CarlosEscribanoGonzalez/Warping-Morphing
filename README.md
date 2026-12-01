@@ -43,3 +43,6 @@ Three MATLAB scripts written to understand the fundamentals of image warping. Ea
 * Run the script and select three points (a triangle) on each image, **in the same order** on both
 * Wait until the program finishes
 * In the morphing script, the resulting GIFs are saved in the `output` folder
+
+## Disclaimer
+The base code was provided by the professor and covered image loading, output generation and Delaunay triangulation. I implemented the warping and morphing algorithms described above.
